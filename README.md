@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Analytics Engineer, but also interested on game development.
+
+I like to do stuff on Kotlin and Python.
